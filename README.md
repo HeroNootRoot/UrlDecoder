@@ -14,4 +14,4 @@ $ cd UrlDecoder
 
 $ python3 UrlDecoder.py
 
-(C)CopyRight "Nootroot72", "Herobrine pvper", "HeroNootroot"
+
